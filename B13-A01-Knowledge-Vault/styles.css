@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+.btn {
+    width: 164px;
+    height: 44px;
+    color: #ffffff;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: rgba(70, 145, 101, 1);
+    padding: 12px 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-two {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    padding-top: 34px;
+    max-width: 1600px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Navigation */
+nav {
+    max-width: 1144px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+/* Banner */
+#banner {
+    max-width: 1600px;
+    width: 100%;
+    margin: 70px auto 134px;
+    background-image: url(./assets/hero-bg.png);
+    background-size: cover;
+    background-position: center;
+    padding-top: 100px;
+    text-align: center;
+}
+
+/* Headings */
+h2 {
+    color: #ffffff;
+}
+
